@@ -1,0 +1,14 @@
+# Compiled programs and build files
+*.exe
+*.out
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+build/
+
+# Editor files
+.vscode/
+.vs/
